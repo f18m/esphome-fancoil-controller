@@ -3,6 +3,9 @@
 # ESPHome PACKAGE configuration file
 # See https://esphome.io/components/packages/
 #
+#
+# DEPRECATED CONFIG -- EXPOSING A "select" COMPONENT -- USE main-climate.yaml INSTEAD
+#
 
 # Package available substitutions
 substitutions:
